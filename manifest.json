@@ -3,6 +3,6 @@
   "short_name": "Meet & Talks",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#faf8f5",
-  "theme_color": "#281a31"
+  "background_color": "#fffaf3",
+  "theme_color": "#fffaf3"
 }
