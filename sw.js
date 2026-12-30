@@ -1,4 +1,4 @@
-const CACHE_NAME = 'meet-talks-v5-pwa-orange-blue';
+const CACHE_NAME = 'meet-talks-v6-vivid-category-backgrounds';
 const APP_SHELL = [
   './',
   './index.html',
