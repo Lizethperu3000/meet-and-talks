@@ -64,3 +64,5 @@ self.addEventListener('fetch', event => {
 // Cache refresh: meet-talks-v10-spanish-question-black
 
 // Cache refresh: meet-talks-v14-compact-original-design
+
+// Cache refresh: meet-talks-v15-homepage-balanced-spacing
