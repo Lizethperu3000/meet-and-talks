@@ -58,3 +58,5 @@ self.addEventListener('fetch', event => {
     })
   );
 });
+
+// Cache refresh: meet-talks-v8-black-spanish-text-logo

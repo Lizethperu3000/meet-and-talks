@@ -48,6 +48,13 @@ h2{font-size:24px;line-height:1.15;margin:24px 0 7px;letter-spacing:-.7px}.headi
 .skip{display:block;margin:8px auto 13px;text-decoration:underline;text-underline-offset:3px}.bar{height:7px;background:rgba(255,255,255,.55);border-radius:20px;overflow:hidden}.bar span{display:block;height:100%;width:0;background:linear-gradient(90deg,#ff7900,#0755c9);border-radius:20px;transition:width .2s}
 footer{text-align:center;color:#a29aa8;font-size:10px;font-weight:800;letter-spacing:1px;line-height:1.7;padding:22px 12px 6px}
 @media(max-width:390px){main{padding-left:14px;padding-right:14px}.tile{min-height:137px;padding:13px}.card{padding:22px 17px;min-height:280px}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.game-wordmark{display:flex;flex-direction:column;align-items:center;justify-content:center;margin:2px auto 10px;padding:2px 8px 5px;color:#082b78;text-align:center}
+.game-wordmark strong{font-size:22px;line-height:1;font-weight:950;letter-spacing:-.8px}
+.game-wordmark strong span{color:#ffc400}
+.game-wordmark small{margin-top:4px;font-size:10px;font-weight:750;letter-spacing:.3px;color:#082b78}
+.q-es{color:#111111!important}
+
 </style>
 </head>
 <body>
@@ -55,7 +62,7 @@ footer{text-align:center;color:#a29aa8;font-size:10px;font-weight:800;letter-spa
 <main>
 <div class="toolbar"></div>
 <section id="home"><h2 id="heading">¿Qué se te antoja conversar? <span class="heading-en">What would you like to talk about?</span></h2><p class="intro" id="intro">Cuatro niveles de conversación. Elige un color y deja que fluya.<br><span>Four levels of conversation. Pick a color and let it flow.</span></p><div class="grid" id="tiles"></div><button class="surprise" id="surprise">✦ &nbsp; Sorpréndeme</button><div class="home-note">200 QUESTIONS · 4 COLORS · 2 LANGUAGES</div></section>
-<section id="game" class="hidden"><div class="game-brand"><img src="meet-talks-logo.png" alt="Meet & Talks by Lizeth Yarlequé"></div><button class="back" id="back">← Todas las categorías / All categories</button><div class="card"><div class="category" id="category"></div><div class="question"><div class="q-es"><span class="q-label">ESPAÑOL</span><span id="question-es"></span></div><div class="q-en"><span class="q-label">ENGLISH</span><span id="question-en"></span></div></div><div class="count" id="count"></div></div><div class="actions"><button class="btn prev" id="previous">← Anterior / Previous</button><button class="btn next" id="next">Siguiente / Next →</button></div><button class="skip" id="skip">Saltar esta pregunta / Skip this question</button><div class="bar"><span id="progress"></span></div></section>
+<section id="game" class="hidden"><button class="back" id="back">← Todas las categorías / All categories</button><div class="game-wordmark"><strong>Meet <span>&amp;</span> Talks</strong><small>by Lizeth Yarlequé</small></div><div class="card"><div class="category" id="category"></div><div class="question"><div class="q-es"><span class="q-label">ESPAÑOL</span><span id="question-es"></span></div><div class="q-en"><span class="q-label">ENGLISH</span><span id="question-en"></span></div></div><div class="count" id="count"></div></div><div class="actions"><button class="btn prev" id="previous">← Anterior / Previous</button><button class="btn next" id="next">Siguiente / Next →</button></div><button class="skip" id="skip">Saltar esta pregunta / Skip this question</button><div class="bar"><span id="progress"></span></div></section>
 <footer>MEET & TALKS · LIZETH YARLEQUÉ<br>GOOD QUESTIONS. REAL CONNECTIONS.</footer>
 </main>
 <script>
