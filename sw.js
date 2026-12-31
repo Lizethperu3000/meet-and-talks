@@ -59,4 +59,4 @@ self.addEventListener('fetch', event => {
   );
 });
 
-// Cache refresh: meet-talks-v8-black-spanish-text-logo
+// Cache refresh: meet-talks-v9-new-header-logo

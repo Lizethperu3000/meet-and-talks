@@ -26,12 +26,12 @@ body.playing-blue{--scene:#168BFF;--scene-ink:#fff}
 body.playing-red{--scene:#FF4055;--scene-ink:#fff}
 body.playing-green{--scene:#12B76A;--scene-ink:#062f22}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:ui-rounded,"SF Pro Rounded",system-ui,-apple-system,sans-serif}button{font:inherit;cursor:pointer}
-header{position:relative;overflow:hidden;padding:27px 20px 28px;text-align:center;background:#fff1e5;border-bottom:1px solid #ffd1ad;transition:background .22s ease}
+header{position:relative;overflow:hidden;padding:20px 20px 22px;text-align:center;background:#fff1e5;border-bottom:1px solid #ffd1ad;transition:background .22s ease}
 header:before,header:after{content:"";position:absolute;border-radius:50%;pointer-events:none}header:before{width:140px;height:140px;background:#ff9d24;left:-60px;top:-70px}header:after{width:110px;height:110px;background:#168bff;right:-42px;bottom:-50px}
-.header-inner{position:relative;z-index:1;max-width:680px;margin:auto}.eyebrow{font-size:10px;font-weight:900;letter-spacing:2.3px;color:#0755c9}
+.header-inner{position:relative;z-index:1;max-width:680px;margin:auto}.main-logo{display:block;width:min(100%,250px);height:auto;max-height:245px;object-fit:contain;margin:9px auto 2px}.eyebrow{font-size:10px;font-weight:900;letter-spacing:2.3px;color:#0755c9}
 h1{font-size:clamp(35px,8vw,49px);line-height:1;margin:10px 0 7px;font-weight:900;letter-spacing:-1.8px}h1 span{color:#ff7900}.author{font-size:12px;font-weight:700;color:#34435b}.tag{margin:14px auto 0;max-width:430px;font-size:14px;line-height:1.5;color:#34435b}.tag span{display:block;margin-top:5px;color:#52627a}
 
-.game-brand{display:flex;justify-content:center;align-items:center;margin:0 auto 8px;padding:8px 14px 5px;background:rgba(255,255,255,.96);border-radius:18px;max-width:230px;box-shadow:0 5px 18px rgba(10,25,50,.12)}.game-brand img{display:block;width:100%;max-width:195px;height:auto;max-height:115px;object-fit:contain}
+
 main{max-width:700px;margin:auto;padding:19px 17px 34px}.toolbar{display:none}
 h2{font-size:24px;line-height:1.15;margin:24px 0 7px;letter-spacing:-.7px}.heading-en{display:block;margin-top:5px;font-size:17px;letter-spacing:-.3px;color:#52627a}.intro{font-size:13px;line-height:1.55;color:var(--muted);margin:0}.intro span{color:#52627a}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:19px}.tile{position:relative;overflow:hidden;min-height:150px;border:0;border-radius:23px;padding:15px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;color:#29243a;box-shadow:0 5px 0 rgba(42,33,58,.07);transition:transform .16s,box-shadow .16s}.tile:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(42,33,58,.07)}
@@ -48,21 +48,14 @@ h2{font-size:24px;line-height:1.15;margin:24px 0 7px;letter-spacing:-.7px}.headi
 .skip{display:block;margin:8px auto 13px;text-decoration:underline;text-underline-offset:3px}.bar{height:7px;background:rgba(255,255,255,.55);border-radius:20px;overflow:hidden}.bar span{display:block;height:100%;width:0;background:linear-gradient(90deg,#ff7900,#0755c9);border-radius:20px;transition:width .2s}
 footer{text-align:center;color:#a29aa8;font-size:10px;font-weight:800;letter-spacing:1px;line-height:1.7;padding:22px 12px 6px}
 @media(max-width:390px){main{padding-left:14px;padding-right:14px}.tile{min-height:137px;padding:13px}.card{padding:22px 17px;min-height:280px}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
-
-.game-wordmark{display:flex;flex-direction:column;align-items:center;justify-content:center;margin:2px auto 10px;padding:2px 8px 5px;color:#082b78;text-align:center}
-.game-wordmark strong{font-size:22px;line-height:1;font-weight:950;letter-spacing:-.8px}
-.game-wordmark strong span{color:#ffc400}
-.game-wordmark small{margin-top:4px;font-size:10px;font-weight:750;letter-spacing:.3px;color:#082b78}
-.q-es{color:#111111!important}
-
 </style>
 </head>
 <body>
-<header><div class="header-inner"><div class="eyebrow">A SPACE TO CONNECT</div><h1>Meet & Talks</h1><div class="author">Created by Lizeth Yarlequé</div><div class="tag" id="tag">Preguntas para romper el hielo, conocernos y conectar de verdad.<br><span lang="en">Questions to break the ice, get to know each other and build real connections.</span></div></div></header>
+<header><div class="header-inner"><div class="eyebrow">A SPACE TO CONNECT</div><img class="main-logo" src="meet-talks-logo.png" alt="Meet & Talks by Lizeth Yarlequé"><div class="tag" id="tag">Preguntas para romper el hielo, conocernos y conectar de verdad.<br><span lang="en">Questions to break the ice, get to know each other and build real connections.</span></div></div></header>
 <main>
 <div class="toolbar"></div>
 <section id="home"><h2 id="heading">¿Qué se te antoja conversar? <span class="heading-en">What would you like to talk about?</span></h2><p class="intro" id="intro">Cuatro niveles de conversación. Elige un color y deja que fluya.<br><span>Four levels of conversation. Pick a color and let it flow.</span></p><div class="grid" id="tiles"></div><button class="surprise" id="surprise">✦ &nbsp; Sorpréndeme</button><div class="home-note">200 QUESTIONS · 4 COLORS · 2 LANGUAGES</div></section>
-<section id="game" class="hidden"><button class="back" id="back">← Todas las categorías / All categories</button><div class="game-wordmark"><strong>Meet <span>&amp;</span> Talks</strong><small>by Lizeth Yarlequé</small></div><div class="card"><div class="category" id="category"></div><div class="question"><div class="q-es"><span class="q-label">ESPAÑOL</span><span id="question-es"></span></div><div class="q-en"><span class="q-label">ENGLISH</span><span id="question-en"></span></div></div><div class="count" id="count"></div></div><div class="actions"><button class="btn prev" id="previous">← Anterior / Previous</button><button class="btn next" id="next">Siguiente / Next →</button></div><button class="skip" id="skip">Saltar esta pregunta / Skip this question</button><div class="bar"><span id="progress"></span></div></section>
+<section id="game" class="hidden"><button class="back" id="back">← Todas las categorías / All categories</button><div class="card"><div class="category" id="category"></div><div class="question"><div class="q-es"><span class="q-label">ESPAÑOL</span><span id="question-es"></span></div><div class="q-en"><span class="q-label">ENGLISH</span><span id="question-en"></span></div></div><div class="count" id="count"></div></div><div class="actions"><button class="btn prev" id="previous">← Anterior / Previous</button><button class="btn next" id="next">Siguiente / Next →</button></div><button class="skip" id="skip">Saltar esta pregunta / Skip this question</button><div class="bar"><span id="progress"></span></div></section>
 <footer>MEET & TALKS · LIZETH YARLEQUÉ<br>GOOD QUESTIONS. REAL CONNECTIONS.</footer>
 </main>
 <script>

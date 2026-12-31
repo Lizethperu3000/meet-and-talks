@@ -1,6 +1,6 @@
 {
   "id": "./",
-  "name": "Meet & Talks — Lizeth Yarlequé",
+  "name": "Meet & Talks",
   "short_name": "Meet & Talks",
   "description": "Preguntas para romper el hielo, conocernos y conectar de verdad. Questions to break the ice and build real connections.",
   "lang": "es",
@@ -26,12 +26,6 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
-    },
-    {
-      "src": "icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
     }
   ]
 }
