@@ -1,4 +1,4 @@
-const CACHE_NAME = 'meet-talks-v6-vivid-category-backgrounds';
+const CACHE_NAME = 'meet-talks-v8-yellow-blue-logo';
 const APP_SHELL = [
   './',
   './index.html',
@@ -6,7 +6,8 @@ const APP_SHELL = [
   './questions.json',
   './icon-192.png',
   './icon-512.png',
-  './apple-touch-icon.png'
+  './apple-touch-icon.png',
+  './meet-talks-logo.png'
 ];
 
 self.addEventListener('install', event => {
