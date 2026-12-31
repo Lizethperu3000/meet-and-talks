@@ -60,3 +60,5 @@ self.addEventListener('fetch', event => {
 });
 
 // Cache refresh: meet-talks-v9-new-header-logo
+
+// Cache refresh: meet-talks-v10-spanish-question-black

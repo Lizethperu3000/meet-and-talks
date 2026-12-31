@@ -48,6 +48,17 @@ h2{font-size:24px;line-height:1.15;margin:24px 0 7px;letter-spacing:-.7px}.headi
 .skip{display:block;margin:8px auto 13px;text-decoration:underline;text-underline-offset:3px}.bar{height:7px;background:rgba(255,255,255,.55);border-radius:20px;overflow:hidden}.bar span{display:block;height:100%;width:0;background:linear-gradient(90deg,#ff7900,#0755c9);border-radius:20px;transition:width .2s}
 footer{text-align:center;color:#a29aa8;font-size:10px;font-weight:800;letter-spacing:1px;line-height:1.7;padding:22px 12px 6px}
 @media(max-width:390px){main{padding-left:14px;padding-right:14px}.tile{min-height:137px;padding:13px}.card{padding:22px 17px;min-height:280px}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Readability fix: Spanish question text must remain black on the white card,
+   even when the page background belongs to the blue or red category. */
+.q-es #question-es,
+#question-es {
+  color: #111111 !important;
+  -webkit-text-fill-color: #111111 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
 </style>
 </head>
 <body>
