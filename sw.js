@@ -64,3 +64,5 @@ self.addEventListener('fetch', event => {
 // Cache refresh: meet-talks-v10-spanish-question-black
 
 // Cache refresh: meet-talks-v12-restored-design-iphone-fit
+
+// Cache refresh: meet-talks-v13-iphone-safe-area-header
